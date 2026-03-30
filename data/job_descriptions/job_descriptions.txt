@@ -1,0 +1,278 @@
+Job Title: Senior AI Engineer
+Company: TechCorp Inc
+Location: San Francisco, CA
+Type: Full-Time
+
+We are looking for a Senior AI Engineer to join our growing team. You will design and build LLM-powered applications, RAG pipelines, and intelligent automation systems that serve millions of users.
+
+Responsibilities:
+- Design and implement production-grade LLM applications using LangChain, OpenAI, and Hugging Face
+- Build Retrieval-Augmented Generation pipelines over large enterprise document bases
+- Fine-tune open-source models using LoRA and PEFT on domain-specific datasets
+- Collaborate with product and engineering teams to ship AI features end-to-end
+- Evaluate model outputs using RAGAS, LangSmith, and custom benchmarks
+- Deploy models on AWS SageMaker and maintain CI/CD pipelines
+
+Requirements:
+- 2+ years of experience building AI/ML systems in production
+- Strong Python skills and hands-on experience with PyTorch or TensorFlow
+- Experience with OpenAI API, Anthropic Claude, or equivalent LLM APIs
+- Familiarity with vector databases such as Pinecone, FAISS, or Chroma
+- Experience with FastAPI, Docker, and cloud platforms (AWS, GCP, or Azure)
+
+Preferred:
+- Experience fine-tuning transformer models
+- Knowledge of prompt engineering and evaluation frameworks
+- Open source contributions to AI/ML projects
+
+---
+
+Job Title: Machine Learning Engineer
+Company: DataDriven Labs
+Location: New York, NY
+Type: Full-Time
+
+DataDriven Labs is hiring a Machine Learning Engineer to help build the next generation of intelligent data pipelines and predictive models.
+
+Responsibilities:
+- Develop and maintain machine learning models for classification, regression, and NLP tasks
+- Build and optimize data preprocessing and feature engineering pipelines
+- Deploy ML models to production using Docker, Kubernetes, and AWS SageMaker
+- Monitor model performance and retrain models as needed
+- Work closely with data scientists and software engineers in an Agile environment
+
+Requirements:
+- Strong experience with scikit-learn, XGBoost, PyTorch, or TensorFlow
+- Proficiency in Python and SQL
+- Experience with MLflow, Weights and Biases, or similar experiment tracking tools
+- Solid understanding of statistics and machine learning fundamentals
+- Experience with data pipeline tools such as Apache Spark or Airflow
+
+Preferred:
+- Experience with NLP and transformer models
+- Knowledge of Kubernetes and distributed training
+- Experience with Hugging Face Transformers library
+
+---
+
+Job Title: NLP Engineer
+Company: Conversational AI Co
+Location: Remote
+Type: Full-Time
+
+We are building the future of conversational AI and need an NLP Engineer who is passionate about language models, dialogue systems, and text understanding.
+
+Responsibilities:
+- Design and implement NLP pipelines for intent detection, entity extraction, and sentiment analysis
+- Fine-tune and evaluate large language models for specific domains
+- Build evaluation frameworks to benchmark model performance
+- Research and apply state-of-the-art NLP techniques from recent papers
+- Work with annotators and data teams to build high-quality training datasets
+
+Requirements:
+- Deep understanding of NLP fundamentals including tokenization, embeddings, and attention mechanisms
+- Experience with Hugging Face Transformers and PEFT fine-tuning techniques
+- Strong Python programming skills
+- Experience with text classification, NER, and sequence-to-sequence models
+- Familiarity with evaluation metrics such as BLEU, ROUGE, F1, and BERTScore
+
+Preferred:
+- Experience with RLHF or instruction tuning
+- Knowledge of multilingual NLP
+- Published research or open source contributions in NLP
+
+---
+
+Job Title: Generative AI Developer
+Company: InnovateTech
+Location: Austin, TX
+Type: Full-Time
+
+InnovateTech is looking for a Generative AI Developer to join our AI products team. You will build creative AI applications using the latest foundation models.
+
+Responsibilities:
+- Build generative AI applications using GPT-4, Claude, Gemini, and open-source LLMs
+- Design and optimize prompts for various business use cases
+- Implement RAG systems to ground model outputs in enterprise knowledge bases
+- Develop multi-agent workflows using LangChain and LlamaIndex
+- Integrate AI capabilities into existing products via REST APIs
+
+Requirements:
+- Hands-on experience with OpenAI, Anthropic, or Google AI APIs
+- Experience building RAG applications with vector databases
+- Strong Python and FastAPI skills
+- Understanding of prompt engineering patterns and best practices
+- Experience deploying AI services on cloud platforms
+
+Preferred:
+- Experience with LangChain agents and tool use
+- Knowledge of AI safety and responsible AI practices
+- Experience with streaming and real-time AI applications
+
+---
+
+Job Title: AI Research Engineer
+Company: DeepMind Research Labs
+Location: Seattle, WA
+Type: Full-Time
+
+We are seeking an AI Research Engineer to work at the intersection of research and engineering, helping to translate cutting-edge AI research into scalable systems.
+
+Responsibilities:
+- Implement and reproduce state-of-the-art AI models from research papers
+- Build evaluation harnesses and benchmarks for language model assessment
+- Collaborate with researchers to scale experiments and optimize training pipelines
+- Contribute to open source AI tooling and publish technical findings
+- Design adversarial test cases and robustness evaluations for AI models
+
+Requirements:
+- Strong background in deep learning and transformer architectures
+- Experience with distributed training using PyTorch and CUDA
+- Ability to read and implement ideas from ML research papers
+- Experience with experiment tracking and reproducibility tools
+- Strong mathematical foundation in linear algebra, probability, and optimization
+
+Preferred:
+- Experience training large language models from scratch
+- Familiarity with RLHF, DPO, or other alignment techniques
+- Publications or contributions to ML conferences such as NeurIPS, ICML, or ACL
+
+---
+
+Job Title: Python AI Automation Engineer
+Company: AutoFlow Systems
+Location: Chicago, IL
+Type: Full-Time
+
+AutoFlow Systems is hiring a Python AI Automation Engineer to build intelligent workflows that combine browser automation, AI reasoning, and API integrations.
+
+Responsibilities:
+- Build AI-powered automation agents using Playwright, Selenium, and Python
+- Integrate LLMs into automation pipelines for decision making and content generation
+- Design and implement web scraping and data extraction systems at scale
+- Build REST APIs with FastAPI to expose automation capabilities
+- Monitor and maintain automation reliability in production environments
+
+Requirements:
+- Strong Python programming skills
+- Experience with Playwright or Selenium for browser automation
+- Familiarity with LLM APIs and prompt engineering
+- Experience building and consuming REST APIs
+- Knowledge of Docker and cloud deployment
+
+Preferred:
+- Experience with stealth browser automation techniques
+- Knowledge of anti-bot detection evasion
+- Experience with real-time streaming using WebSockets
+
+---
+
+Job Title: LLMOps Engineer
+Company: ModelOps Inc
+Location: Remote
+Type: Full-Time
+
+We are looking for an LLMOps Engineer to help us build and maintain the infrastructure for deploying, monitoring, and improving large language models in production.
+
+Responsibilities:
+- Design and implement LLM serving infrastructure for low-latency inference
+- Build evaluation pipelines to continuously monitor model quality in production
+- Implement prompt versioning, A/B testing, and model rollback systems
+- Optimize inference costs through caching, batching, and model quantization
+- Collaborate with ML engineers to streamline model deployment workflows
+
+Requirements:
+- Experience with LLM inference frameworks such as vLLM, TGI, or TensorRT
+- Strong Python and DevOps skills
+- Experience with Kubernetes, Docker, and cloud infrastructure
+- Familiarity with monitoring tools such as Datadog, Prometheus, or Grafana
+- Understanding of LLM evaluation metrics and benchmarks
+
+Preferred:
+- Experience with model quantization and optimization techniques
+- Knowledge of RAG systems and vector database management
+- Experience with CI/CD pipelines for ML systems
+
+---
+
+Job Title: Full Stack AI Engineer
+Company: StartupAI
+Location: Boston, MA
+Type: Full-Time
+
+StartupAI is a fast-growing startup building AI-native products. We need a Full Stack AI Engineer who can ship end-to-end AI features from model to UI.
+
+Responsibilities:
+- Build full-stack web applications with AI capabilities baked in from day one
+- Develop backend APIs in FastAPI or Node.js to serve AI model outputs
+- Build clean and responsive frontends using React or Vue
+- Integrate LLM features including chat, summarization, and document Q&A into products
+- Own features end-to-end from design to deployment
+
+Requirements:
+- Strong Python and JavaScript skills
+- Experience with FastAPI or Django for backend development
+- Frontend experience with React or similar frameworks
+- Familiarity with OpenAI or Hugging Face APIs
+- Experience with PostgreSQL and basic cloud deployment
+
+Preferred:
+- Experience with real-time features using WebSockets
+- Knowledge of vector databases and semantic search
+- Strong UI/UX sensibility
+
+---
+
+Job Title: Conversational AI Engineer
+Company: ChatBot Pro
+Location: Remote
+Type: Contract
+
+ChatBot Pro is looking for a Conversational AI Engineer to build and improve our suite of AI-powered chatbots deployed across enterprise clients.
+
+Responsibilities:
+- Design dialogue flows and conversation architectures for enterprise chatbots
+- Fine-tune and prompt-engineer LLMs for specific customer service domains
+- Build intent recognition and entity extraction pipelines
+- Integrate chatbots with CRM systems, ticketing tools, and internal APIs
+- Analyze conversation logs to identify failure modes and improve model performance
+
+Requirements:
+- Experience building production chatbots using LLMs or dialogue frameworks
+- Strong prompt engineering skills across multiple LLM providers
+- Python programming and API integration experience
+- Understanding of conversational design principles
+- Experience with evaluation of chatbot quality and user satisfaction metrics
+
+Preferred:
+- Experience with Rasa, Dialogflow, or similar platforms
+- Knowledge of multi-turn conversation handling and context management
+- Experience with human-in-the-loop review workflows
+
+---
+
+Job Title: Computer Vision and AI Engineer
+Company: VisionAI Corp
+Location: San Diego, CA
+Type: Full-Time
+
+VisionAI Corp is building next-generation visual AI systems. We are looking for an engineer who bridges computer vision and modern LLM capabilities.
+
+Responsibilities:
+- Build multimodal AI systems combining vision and language understanding
+- Train and fine-tune vision models for object detection, classification, and segmentation
+- Integrate vision models with LLMs for visual question answering applications
+- Optimize model inference for real-time video processing
+- Deploy vision AI systems on edge devices and cloud infrastructure
+
+Requirements:
+- Experience with PyTorch and computer vision libraries such as OpenCV and torchvision
+- Familiarity with vision transformer architectures such as ViT, CLIP, and LLaVA
+- Experience with object detection frameworks such as YOLO or Detectron2
+- Strong Python programming skills
+- Experience deploying deep learning models to production
+
+Preferred:
+- Experience with multimodal models and visual grounding
+- Knowledge of edge deployment and model quantization
+- Experience with video understanding and temporal modeling

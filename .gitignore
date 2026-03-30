@@ -1,0 +1,6 @@
+out-jobs/
+__pycache__/
+*.pyc
+*.pyo
+data/job_descriptions/train.bin
+data/job_descriptions/val.bin
