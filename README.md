@@ -1,9 +1,10 @@
-# nanoGPT — Job Descriptions Language Model
+# xLM — Job Descriptions Language Model
 
-> Training a GPT-2 style transformer from scratch on real-world job description data, to understand how large language models work at the implementation level.
+> The foundational model layer of the xHR ecosystem. Training a GPT-2 style transformer from scratch on real-world job description data, to understand how large language models work at the implementation level.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-orange?logo=pytorch)
+![Part of](https://img.shields.io/badge/Part%20of-xHR%20Ecosystem-black)
 ![Based on](https://img.shields.io/badge/Based%20on-Karpathy%2FnanoGPT-black?logo=github)
 ![License](https://img.shields.io/badge/License-MIT-brightgreen)
 
@@ -154,9 +155,15 @@ Training and validation loss across 3,000 iterations on the job descriptions dat
 
 ---
 
-## Connection to xHR
+## xLM + xHR — Two sides of the same coin
 
-This project is a natural complement to [xHR — AI Job Application Agent](https://github.com/ajaykattevirupu/job-copilot). While xHR uses GPT-4o-mini via API to tailor resumes and score job fit, this project explores what happens inside the model — building intuition for why prompt engineering works, why temperature matters, and what the model is actually doing when it generates text.
+| | xHR (job-copilot) | xLM |
+|---|---|---|
+| What | AI job application agent | Job description language model |
+| How | GPT-4o-mini via API | GPT-2 style, trained from scratch |
+| Layer | Product | Research / Foundational model |
+
+xHR uses large frontier models to tailor resumes and score job fit. xLM goes one level deeper — training a GPT-style transformer from scratch on the same job description data, building intuition for why prompt engineering works, why temperature matters, and what the model is actually doing when it generates text.
 
 ---
 
